@@ -23,3 +23,11 @@ An end-to-end food-tech business intelligence project utilizing **Microsoft Exce
 ## Repository Contents
 * `Zomato.pbix` – Interactive Power BI dashboard file
 * `Zomato.pdf` – Exported visual report of the dashboard
+
+## Dashboard Preview
+![Page 1](Screenshot%202026-11-30%20035337.png)
+![Page 2](Screenshot%202026-11-30%20035352.png)
+![Page 3](Screenshot%202026-11-30%20035409.png)
+![Page 4](Screenshot%202026-11-30%20035423.png)
+![Page 5](Screenshot%202026-11-30%20035439.png)
+![Page 6](Screenshot%202026-11-30%20035450.png)
